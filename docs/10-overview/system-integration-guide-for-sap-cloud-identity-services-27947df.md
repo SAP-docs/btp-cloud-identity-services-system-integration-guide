@@ -32,11 +32,7 @@ Identity Provisioning distributes users across systems. If you're a new customer
 For more information about our reference architectures, see [Scenario Recommendations](../30-scenario-recommendations/scenario-recommendations-9fc3787.md).
 
 > ### Tip:  
-> Our reference architecture is evolving to better serve the intelligent enterprise. Check out our blog series on where we're going:
-> 
-> -   [Single Sign-On: SAP Reference Architecture for Identity Access Management](https://blogs.sap.com/2021/09/24/single-sign-on-sap-reference-architecture-for-identity-access-management/)
-> 
-> -   [Identity Lifecycle: SAP Reference Architecture for Identity Access Management – Part 1](https://blogs.sap.com/2021/09/27/identity-lifecycle-sap-reference-architecture-for-identity-access-management-part-1/)
+> Our reference architecture is evolving to better serve the intelligent enterprise. For more information, see [SAP Identity Access Management integration with SAP Cloud Identity Services](https://architecture.learning.sap.com/docs/ref-arch/20c6b29b1e) on the SAP Architecture Center.
 
 
 

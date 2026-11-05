@@ -35,9 +35,9 @@ Set up the systems for your provisioning scenario and run the provisioning jobs.
 
 4.  At this point, you can run and monitor a provisioning job.
 
-    For more information, see: [Running and Scheduling Jobs \(User Sync\)](https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM/568fdf1f14f14fd089a3cd15194d19cc/02f401d638bd42e49fb7d39565189c3e.html?version=latest) and [View Provisioning Job Logs](https://help.sap.com/viewer/f48e822d6d484fa5ade7dda78b64d9f5/Cloud/en-US/e5b5176c17ae4ae4bd32ae07877ddd79.html)
+    For more information, see: [Running and Scheduling Jobs \(User Sync\)](https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM/568fdf1f14f14fd089a3cd15194d19cc/02f401d638bd42e49fb7d39565189c3e.html?version=latest) and [Monitor Provisioning Job Logs](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/monitor-provisioning-job-logs?version=Cloud)
 
-5.  \(Optional\) Configure additional source, target and proxy systems supported by the service for your scenarios as described in [Supported Systems](https://help.sap.com/viewer/f48e822d6d484fa5ade7dda78b64d9f5/Cloud/en-US/81ca0c1b51b449daac240a18ee0d3ab1.html).
+5.  \(Optional\) Configure additional source, target and proxy systems supported by the service for your scenarios as described in [Supported Systems](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/supported-systems?version=Cloud).
 
     For more information on how to use the service for user provisioning in default and proxy mode, see the Identity Provisioning section in [Scenario Setup](../40-scenario-setup/scenario-setup-ae9137c.md)
 

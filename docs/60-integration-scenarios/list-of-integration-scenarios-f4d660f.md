@@ -43,6 +43,14 @@ Integrating SAP Concur with SAP Cloud Identity Services - Identity Authenticatio
 		procurement and supply chain solution and Identity
                                 Authentication.")**  
 Integrating SAP Ariba with SAP Cloud Identity Services - Identity Authentication and Identity Provisioning enables user authentication to SAP Ariba and user synchronization between the cloud-based procurement and supply chain solution and Identity Authentication.
+-   **[SAP Field Service Management Integration Scenario](sap-field-service-management-integration-scenario-50c0882.md "Integrating SAP Field Service Management with SAP Cloud Identity Services
+		- Identity
+                                Authentication and Identity Provisioning enables user
+		authentication to SAP Field Service Management and user synchronization
+		between the cloud-based solution for resolving customer issues with end-to-end field service
+		management and Identity
+                                Authentication.")**  
+Integrating SAP Field Service Management with SAP Cloud Identity Services - Identity Authentication and Identity Provisioning enables user authentication to SAP Field Service Management and user synchronization between the cloud-based solution for resolving customer issues with end-to-end field service management and Identity Authentication.
 -   **[SAP BTP Integration Scenario](sap-btp-integration-scenario-0c3b5dc.md "Integrating SAP BTP with
 			SAP Cloud Identity Services enables
 		user authentication with SAP BTP

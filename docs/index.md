@@ -32,10 +32,12 @@
         -   [SAP Identity Management Configuration for SAP S/4HANA](60-integration-scenarios/sap-identity-management-configuration-for-sap-s-4hana-5333b00.md)
     -   [SAP Concur Integration Scenario](60-integration-scenarios/sap-concur-integration-scenario-ef38d9e.md)
     -   [SAP Ariba Integration Scenario](60-integration-scenarios/sap-ariba-integration-scenario-9114a35.md)
+    -   [SAP Field Service Management Integration Scenario](60-integration-scenarios/sap-field-service-management-integration-scenario-50c0882.md)
     -   [SAP BTP Integration Scenario](60-integration-scenarios/sap-btp-integration-scenario-0c3b5dc.md)
     -   [SAP Cloud for Customer Integration Scenario](60-integration-scenarios/sap-cloud-for-customer-integration-scenario-f496a61.md)
     -   [Third-Party Scenarios](60-integration-scenarios/third-party-scenarios-5e37165.md)
     -   [Global User ID in Integration Scenarios](60-integration-scenarios/global-user-id-in-integration-scenarios-a04611d.md)
-        -   [Usage of Global User ID](60-integration-scenarios/usage-of-global-user-id-5dcc5a6.md)
+        -   [Step-by-Step Example for Setting Up the Global User ID](60-integration-scenarios/step-by-step-example-for-setting-up-the-global-user-id-4658955.md)
+        -   [Provision Only Global User ID to Target Systems](60-integration-scenarios/provision-only-global-user-id-to-target-systems-9603c33.md)
 -   [Application Scenarios](70-application-scenarios/application-scenarios-fc176b1.md)
 

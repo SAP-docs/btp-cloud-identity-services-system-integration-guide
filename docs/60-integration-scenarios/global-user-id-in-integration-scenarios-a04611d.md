@@ -35,7 +35,7 @@ There are two approaches for implementing Global User ID:
     ![](images/Global_User_ID_Custom_310740a.png)
 
     > ### Caution:  
-    > You are allowed to generate and distribute your own Global User ID only when all applications in your landscape support it. If you start using it too early, there might be inconsistencies in your landscape without the possibility to correct them.
+    > If you choose to generate and distribute your own Global User ID, ensure that all updates are processed through SAP Cloud Identity Services. To maintain consistency across your landscape, any changes must then be replicated to your target applications - for example, using Identity Provisioning jobs. Previously used Global User ID values cannot be reused.
 
 
 
@@ -75,7 +75,7 @@ Customer Generated ID
 
 List of allowed characters:
 
-0-9, a-f, minus \(-\)
+0-9, a-f, hyphen \(-\)
 
 For more information, see [RFC 4122](https://datatracker.ietf.org/doc/html/rfc4122): *A Universally Unique IDentifier \(UUID\) URN Namespace*
 
@@ -84,7 +84,7 @@ For more information, see [RFC 4122](https://datatracker.ietf.org/doc/html/rfc41
 
 List of allowed characters:
 
-0-9, a-z, A-Z, minus \(-\), plus \(+\), underscore \(\_\), forward slash \(/\), colon \(:\), dot \(.\)
+0-9, a-z, A-Z, hyphen \(-\), plus \(+\), underscore \(\_\), forward slash \(/\), colon \(:\), dot \(.\)
 
 > ### Note:  
 > The at-sign \(@\) is excluded from the valid character set, therefore the email address cannot be used as a Global User ID.
@@ -196,6 +196,23 @@ Two options are available:
 </tr>
 </table>
 
+> ### Note:  
+> **Representation of the SAP Global User ID**
+> 
+> The SAP Global User ID appears in different forms depending on the context in which it is used:
+> 
+> -   In the User Interface:
+> 
+>     Under the *User Management* section of the UI, it is displayed directly as *Global User ID*.
+> 
+> -   In the Tokens:
+> 
+>     In the tokens issued by identity provider, it is represented as *user\_uuid*.
+> 
+> -   In the Transformations:
+> 
+>     In the Identity Provisioning transformations, it is represented using the SCIM schema extension: `urn:ietf:params:scim:schemas:extension:sap:2.0:User` and the SCIM attribute *userUuid* formatted as: `$['urn:ietf:params:scim:schemas:extension:sap:2.0:User']['userUuid']`.
+
 
 
 <a name="loioa04611df60404a248a7a8089c85b9761__section_cbj_rxm_15b"/>
@@ -230,13 +247,17 @@ In the Identity Authentication target system write transformation, add the sourc
 > 
 > ```
 
--   **[Usage of Global User ID](usage-of-global-user-id-5dcc5a6.md "The Global User ID identifier is immutable and unique across technology layers such as
-		user interfaces, APIs, and security tokens, as well as across products and lines of business
-		contributing to a business process in the Intelligent Enterprise. ")**  
-The Global User ID identifier is immutable and unique across technology layers such as user interfaces, APIs, and security tokens, as well as across products and lines of business contributing to a business process in the Intelligent Enterprise.
+-   **[Step-by-Step Example for Setting Up the Global User ID](step-by-step-example-for-setting-up-the-global-user-id-4658955.md "When configuring the Global User ID attribute, for example in SAP Task
+			Center integration scenarios, determine which system owns the attribute and
+		define its format before provisioning it across your landscape.")**  
+When configuring the Global User ID attribute, for example in SAP Task Center integration scenarios, determine which system owns the attribute and define its format before provisioning it across your landscape.
+-   **[Provision Only Global User ID to Target Systems](provision-only-global-user-id-to-target-systems-9603c33.md "The Global User ID is a required attribute for user identification and interaction with
+			Joule, as well as for user correlation in SAP Task Center
+		integrations.")**  
+The Global User ID is a required attribute for user identification and interaction with Joule, as well as for user correlation in SAP Task Center integrations.
 
 **Related Information**  
 
 
-[Usage of Global User ID](usage-of-global-user-id-5dcc5a6.md "The Global User ID identifier is immutable and unique across technology layers such as user interfaces, APIs, and security tokens, as well as across products and lines of business contributing to a business process in the Intelligent Enterprise.")
+[Step-by-Step Example for Setting Up the Global User ID](step-by-step-example-for-setting-up-the-global-user-id-4658955.md "When configuring the Global User ID attribute, for example in SAP Task Center integration scenarios, determine which system owns the attribute and define its format before provisioning it across your landscape.")
 

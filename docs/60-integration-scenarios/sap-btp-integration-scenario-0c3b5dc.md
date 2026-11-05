@@ -160,7 +160,7 @@ We assume that you have an Identity Authentication tenant and your users and gro
             Create a target system for each Cloud Foundry landscape within your global account to which you want to deploy.
 
 
-    -   Provisioning business users to SAP BTP ABAP environment requires setting up the Identity Authentication as a source system and ABAP environment as a target system.
+    -   Provisioning business users to SAP Business AI Platform, ABAP environment requires setting up the Identity Authentication as a source system and ABAP environment as a target system.
 
         -   For source system, see [Identity Authentication](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/source-identity-authentication?version=Cloud)
 

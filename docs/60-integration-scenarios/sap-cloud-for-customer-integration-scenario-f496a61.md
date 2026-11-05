@@ -20,7 +20,7 @@ Identity Authentication and Identity Provisioning play a key role in further int
 
 ## How to Use
 
-Currently, SAP Cloud for Customer does not bundle with SAP Cloud Identity Services - Identity Authentication and Identity Provisioning. Therefore, to integrate the cloud-based solution with both services, you need to purchase an SAP cloud solution, other than SAP Cloud for Customer, which bundles them. This could be, for example, SAP S/4HANA Cloud, SAP SuccessFactors or any other bundled solution listed under [Bundle Tenants and Connectors](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/5db6c8dcf7a347fe81e2a78c3df9ec50.html?version=Cloud) section. As a result, you will get Identity Authentication and Identity Provisioning tenants preconfigured for the purchased solution.
+Currently, SAP Cloud for Customer does not bundle with SAP Cloud Identity Services - Identity Authentication and Identity Provisioning. Therefore, to integrate the cloud-based solution with both services, you need to purchase an SAP cloud solution, other than SAP Cloud for Customer, which bundles them. This could be, for example, SAP S/4HANA Cloud, SAP SuccessFactors or any other bundled solution listed in [SAP Cloud Solutions Bundled with Cloud Identity Services](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/bundles?version=Cloud#sap-cloud-solutions-bundled-with-cloud-identity-services) section. As a result, you will get Identity Authentication and Identity Provisioning tenants preconfigured for the purchased solution.
 
 Also, to use Identity Provisioning for distributing users with Global User ID to SAP Cloud for Customer, your Identity Provisioning tenant must run on SAP Cloud Identity infrastructure. This way you will be able to use the SAP Cloud for Customer connector. In case your tenant is running on SAP BTP, Neo environment, you need to migrate first, as described in [Migrate Identity Provisioning Tenant](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/055f92d5e11d491c97b68223c68179ad.html?version=Cloud).
 
@@ -45,16 +45,16 @@ Last but not least, you need to manually configure the integration between SAP C
 
     -   [User Management](https://help.sap.com/docs/IDENTITY_AUTHENTICATION/6d6d63354d1242d185ab4830fc04feb1/228428f9f476449cafd841a68d75b234.html?version=Cloud)
 
-    -   [Identity Authentication \(Source\)](https://help.sap.com/viewer/f48e822d6d484fa5ade7dda78b64d9f5/Cloud/en-US/e4e25f1fae094c2a89ad62159e1cd230.html)
+    -   [Identity Authentication \(Source\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/source-identity-authentication?version=Cloud)
 
-    -   [SAP Sales Cloud and SAP Service Cloud \(Target\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/1a974bcb1e6b4a6ebd5078e81ebf7875.html?version=Cloud)
+    -   [SAP Sales Cloud and SAP Service Cloud \(Target\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/target-sap-sales-cloud-and-sap-service-cloud?version=Cloud)
 
 
     Provision users from SAP Cloud for Customer to Identity Authentication. Configure SAP Cloud for Customer source system and Identity Authentication target system in the Identity Provisioning admin console and run or schedule a provisioning job. For more information, see:
 
-    -   [SAP Sales Cloud and SAP Service Cloud \(Source\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/8f3edc371dff4c749714702974cd1e48.html?version=Cloud)
+    -   [SAP Sales Cloud and SAP Service Cloud \(Source\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/sap-sales-cloud-and-sap-service-cloud?version=Cloud)
 
-    -   [Identity Authentication \(Target\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/f217bd39c17d47cdb4f89ed19cb2c701.html)
+    -   [Identity Authentication \(Target\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/target-identity-authentication?version=Cloud)
 
 
     For more information, see [Identity Provisioning in SAP Cloud for Customer using System for Cross-Domain Identity Management \(SCIM\)](https://help.sap.com/docs/SAP_CLOUD_FOR_CUSTOMER/b5196c50731249cdb877bd3b44d9f48d/30727bdccd6a4646aa7087bebd783ecd.html?version=CLOUD)

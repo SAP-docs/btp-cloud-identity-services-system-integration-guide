@@ -25,18 +25,23 @@ Identity Authentication and Identity Provisioning play a key role in further int
 
 ## How to Use
 
-Currently, SAP Ariba does not bundle with SAP Cloud Identity Services - Identity Authentication and Identity Provisioning. Therefore, in order to integrate the cloud-based procurement and supply chain solution with both services, you need to purchase an SAP cloud solution, other than SAP Ariba, which bundles with Identity Authentication and Identity Provisioning. This could be, for example, SAP S/4HANA Cloud, SAP SuccessFactors or any other bundled solution listed under [Bundle Tenants and Connectors](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/5db6c8dcf7a347fe81e2a78c3df9ec50.html?version=Cloud) section. As a result, you will get Identity Authentication and Identity Provisioning tenants preconfigured for the purchased solution.
+Since May 2025, SAP Ariba has automated its integration with SAP Cloud Identity Services. This allows you to configure authentication to SAP Ariba with SAP Cloud Identity Services by using the Intelligent Configuration Manager workspace in your SAP Ariba site. If your company is not using SAP Cloud Identity Services and no tenants exist, a new one is provisioned when you configure authentication in the Intelligent Configuration Manager. An initial administrator is created using the S-user ID you provided, and this administrator receives an activation email.
 
-To distribute users with Global User ID to SAP Ariba you need to use the Identity Provisioning connector for SAP Ariba Applications. This connector is enabled only for Identity Provisioning tenants running on the SAP Cloud Identity Services infrastructure. In case your tenant is running on SAP BTP, Neo environment, you need to migrate first, as described in [Migrate Identity Provisioning Tenant](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/055f92d5e11d491c97b68223c68179ad.html?version=Cloud).
+For more information, see [Configure Authentication with SAP Cloud Identity Services for SAP Ariba Solutions in Intelligent Configuration Manager](https://help.sap.com/docs/ariba/88ea813a3d0f42878f90775648ed03ca/97dba9c29d1b442ba893842f56708994.html?locale=en-US).
+
+This automation prepares the trust configuration between Identity Authentication and SAP Ariba. It also preconfigures Identity Authentication version 2 as the source system and SAP Ariba Applications as the target system to ensure user account synchronization.
+
+For more information, see:
+
+-   [Activating Authentication without Existing SAP Cloud Identity Services Tenants](https://help.sap.com/docs/ariba/88ea813a3d0f42878f90775648ed03ca/566553f7b9e84508bd8baa2ca1ed4f7a.html?locale=en-US)
+-   [Activating Authentication with Existing SAP Cloud Identity Services Tenants](https://help.sap.com/docs/ariba/88ea813a3d0f42878f90775648ed03ca/d27ee34194994dcb9bd30983c310f9a5.html?locale=en-US)
 
 > ### Note:  
 > The following procedure is not applicable for SAP Business Network \(formerly known as SAP Ariba Network\), which has its own dedicated connector in Identity Provisioning.
 
-To configure the integration between SAP Ariba and SAP Cloud Identity Services, proceed as follows:
+You can customize the preconfigured authentication and user provisioning setup based on your requirements. The following is a list of references to the Identity Authentication and Identity Provisioning documentation.
 
-1.  Configure integration between Identity Authentication and SAP Ariba.
-
-    Set up the trust between Identity Authentication and SAP Ariba. Decide whether Identity Authentication will be configured as the identity provider \(IdP\) for SAP Ariba or you will use your own IdP, and therefore configure Identity Authentication as a proxy for authentication. For more information, see the Identity Authentication documentation:
+1.  Configure the integration between Identity Authentication and SAP Ariba.
 
     -   [Configure Applications](https://help.sap.com/docs/IDENTITY_AUTHENTICATION/6d6d63354d1242d185ab4830fc04feb1/61ad3b0796ca4f5bae706632a29b1418.html)
 
@@ -52,29 +57,31 @@ To configure the integration between SAP Ariba and SAP Cloud Identity Services, 
     -   Use Identity Provisioning.
 
         > ### Note:  
-        > The SAP Ariba Applications source and target systems consume SCIM 2.0 API provided by the cloud-based procurement and supply chain solution. For more information about the SAP Ariba SCIM API scope of support, see SAP Note [3228340](https://me.sap.com/notes/3228340).
+        > The SAP Ariba Applications source and target systems consume SCIM 2.0 API provided by the cloud-based procurement and supply chain solution. For more information about the SAP Ariba SCIM API scope of support, see [SAP Ariba SCIM API](https://help.sap.com/docs/ARIBA_APIS_CDC/32f7a26e878a49509192814228bf4499/21cd220f389c42b69991d784cc00ca4f.html).
 
         Typical scenario for new SAP Ariba customers \(greenfield scenario\) - Create new users in Identity Authentication and provision them to SAP Ariba. You can do this using any of the following options: self-register users, upload them from CSV files, provision them by Identity Provisioning from existing user stores, such as Microsoft AD, AS ABAP, SAP SuccessFactors. For more information, see:
 
         -   [User Management](https://help.sap.com/docs/IDENTITY_AUTHENTICATION/6d6d63354d1242d185ab4830fc04feb1/228428f9f476449cafd841a68d75b234.html?version=Cloud)
 
-        -   [Identity Authentication \(Target\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/f217bd39c17d47cdb4f89ed19cb2c701.html)
+        -   [Identity Authentication \(Target\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/target-identity-authentication?version=Cloud)
 
-        -   [Identity Authentication \(Source\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/e4e25f1fae094c2a89ad62159e1cd230.html)
+        -   [Identity Authentication \(Source\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/source-identity-authentication?version=Cloud)
 
-        -   [SAP Ariba Applications \(Target\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/47c890311337469e8615de705c54b3f4.html)
+        -   [SAP Ariba Applications \(Target\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/target-sap-ariba-applications?version=Cloud)
 
 
         Typical scenario for existing SAP Ariba customers \(brownfield scenario\) - Provision users from SAP Ariba to Identity Authentication. Configure SAP Ariba Applications source system and Identity Authentication target system in the Identity Provisioning admin console and run or schedule a provisioning job. For more information, see:
 
-        -   [SAP Ariba Applications \(Source\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/0ef109106be242319bb18ac4130a9564.html)
+        -   [SAP Ariba Applications \(Source\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/sap-ariba-applications?version=Cloud)
 
-        -   [Identity Authentication \(Target\)](https://help.sap.com/docs/IDENTITY_PROVISIONING/f48e822d6d484fa5ade7dda78b64d9f5/f217bd39c17d47cdb4f89ed19cb2c701.html)
+        -   [Identity Authentication \(Target\)](https://help.sap.com/docs/cloud-identity-services/cloud-identity-services/target-identity-authentication?version=Cloud)
 
 
     -   Use existing SAP Ariba APIs.
 
-        Provision users by using OData API and file upload.
+        -   [SCIM API for User and Group Master Data](https://api.sap.com/api/mds/overview)
+        -   Provision users by using OData API and file upload.
+
 
 
 
